@@ -16,7 +16,9 @@ public:
         }
         int cnt=0;
         queue<int> Q;
-        for(int i=0; i<numCourses; i++) if(arr[i].size()==0)Q.push(i);
+        for(int i=0; i<numCourses; i++) {
+            if(arr[i].size()==0)Q.push(i);
+        }
         while(!Q.empty()){
             int cur = Q.front(); Q.pop();
             cnt++;
